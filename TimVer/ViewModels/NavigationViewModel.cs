@@ -137,7 +137,7 @@ internal sealed partial class NavigationViewModel : ObservableObject
 
     #region Copy to clipboard command
     [RelayCommand]
-    private async Task CopyToClipboard()
+    private async Task CopyPageToClipboard()
     {
         await ClipboardHelper.CopyPageToClipboard(CurrentViewModel!);
     }
@@ -253,7 +253,7 @@ internal sealed partial class NavigationViewModel : ObservableObject
             // With control
             case (ModifierKeys.Control, Key.C, _):
                 e.Handled = true;
-                await CopyToClipboard();
+                await CopyPageToClipboard();
                 break;
 
             case (ModifierKeys.Control, Key.OemComma, _):

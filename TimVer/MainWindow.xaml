@@ -86,10 +86,10 @@
                     Width="40"
                     Margin="0,0,5,0"
                     HorizontalAlignment="Center"
-                    Command="{Binding CopyToClipboardCommand}"
+                    Command="{Binding CopyPageToClipboardCommand}"
                     IsDefault="False" IsTabStop="False"
                     Visibility="{Binding ShowCopyButton, Converter={StaticResource BoolToVisConv}}"
-                    Style="{StaticResource CopyToClipboardButton}"
+                    Style="{StaticResource CopyPageToClipboardButton}"
                     ToolTip="{DynamicResource Button_CopyToClipboardToolTip}" />
 
             <Button Grid.Column="2"

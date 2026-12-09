@@ -43,7 +43,7 @@
 
     <!--#region Copy to clipboard button style-->
     <Style TargetType="Button"
-           x:Key="CopyToClipboardButton"
+           x:Key="CopyPageToClipboardButton"
            BasedOn="{StaticResource MaterialDesignOutlinedButton}">
         <Setter Property="BorderBrush" Value="Transparent" />
         <Setter Property="Content">
