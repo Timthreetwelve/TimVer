@@ -8,21 +8,26 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:viewmodels="clr-namespace:TimVer.ViewModels"
              mc:Ignorable="d"
-             d:DesignHeight="450" d:DesignWidth="600"
+             d:DesignHeight="450"
+             d:DesignWidth="600"
              d:DataContext="{d:DesignInstance Type=viewmodels:ComputerInfoViewModel}"
              TextElement.Foreground="{DynamicResource MaterialDesign.Brush.Foreground}">
 
     <!--#region Resources-->
     <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVisConverter" />
+        <convert:BoolToVisibilityInverter x:Key="BoolToVisInverter" />
         <convert:SpacingConverter x:Key="Spacing" />
     </UserControl.Resources>
     <!--#endregion-->
 
     <Grid>
         <DataGrid Margin="0,0,5,15"
+                  d:ItemsSource="{d:SampleData ItemCount=10}"
                   materialDesign:DataGridAssist.CellPadding="{Binding RowSpacing,
                                                                       Source={x:Static config:UserSettings.Setting},
                                                                       Converter={StaticResource Spacing}}"
+                  AutoGenerateColumns="False"
                   Background="{DynamicResource MaterialDesign.Brush.Card.Background}"
                   CanUserAddRows="False"
                   CanUserDeleteRows="False"
@@ -30,9 +35,49 @@
                   CellStyle="{StaticResource DisplayOnly}"
                   FontFamily="{Binding SelectedFont,
                                        Source={x:Static config:UserSettings.Setting}}"
-                  FontSize="14" HeadersVisibility="None"
+                  FontSize="14"
+                  HeadersVisibility="None"
                   IsReadOnly="True"
-                  ItemsSource="{Binding ComputerInfoList}" />
-
+                  ItemsSource="{Binding ComputerInfoList}"
+                  SelectionMode="Single"
+                  SelectionUnit="FullRow">
+            <DataGrid.Columns>
+                <DataGridTextColumn Binding="{Binding Key}" />
+                <DataGridTextColumn Binding="{Binding Value}"
+                                    Visibility="{Binding ShowCopyIcon,
+                                                         Source={x:Static config:UserSettings.Setting},
+                                                         Converter={StaticResource BoolToVisInverter}}" />
+                <DataGridTemplateColumn Width="Auto"
+                                        Header="{DynamicResource ColumnHead_Value}"
+                                        Visibility="{Binding ShowCopyIcon,
+                                                             Source={x:Static config:UserSettings.Setting},
+                                                             Converter={StaticResource BoolToVisConverter}}">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Grid.Column="0"
+                                           Text="{Binding Value}"
+                                           TextWrapping="Wrap" />
+                                <Button Grid.Column="1"
+                                        Click="CopyButton_Click"
+                                        Command="{Binding DataContext.CopyCellValueCommand,
+                                                          RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        CommandParameter="{Binding Value}"
+                                        Content="&#xE8C8;"
+                                        FontFamily="Segoe Fluent Icons"
+                                        Style="{StaticResource CopyToClipboardButton}"
+                                        Visibility="{Binding IsMouseOver,
+                                                             RelativeSource={RelativeSource AncestorType=DataGridRow},
+                                                             Converter={StaticResource BoolToVisConverter}}" />
+                            </Grid>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
     </Grid>
 </UserControl>

@@ -8,7 +8,8 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:viewmodels="clr-namespace:TimVer.ViewModels"
              mc:Ignorable="d"
-             d:DesignHeight="450" d:DesignWidth="800"
+             d:DesignHeight="450"
+             d:DesignWidth="800"
              d:DataContext="{d:DesignInstance Type=viewmodels:EnvVarViewModel}"
              Background="{DynamicResource MaterialDesign.Brush.Background}"
              FontFamily="Segoe UI"
@@ -16,6 +17,8 @@
 
     <!--#region Resources-->
     <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVisConverter" />
+        <convert:BoolToVisibilityInverter x:Key="BoolToVisInverter" />
         <convert:SpacingConverter x:Key="Spacing" />
     </UserControl.Resources>
     <!--#endregion-->
@@ -30,8 +33,10 @@
 
         <!--#region Filter-->
         <TextBox Grid.Row="0"
-                 Width="280" Height="35"
-                 Margin="15,10,0,0" Padding="10,5"
+                 Width="280"
+                 Height="35"
+                 Margin="15,10,0,0"
+                 Padding="10,5"
                  HorizontalAlignment="Left"
                  VerticalContentAlignment="Top"
                  materialDesign:HintAssist.FloatingHintHorizontalAlignment="Center"
@@ -40,7 +45,8 @@
                  materialDesign:HintAssist.Hint="{DynamicResource EnvironmentInfo_Filter}"
                  materialDesign:HintAssist.IsFloating="True"
                  materialDesign:TextFieldAssist.HasClearButton="True"
-                 FontSize="14" IsTabStop="True"
+                 FontSize="14"
+                 IsTabStop="True"
                  Style="{StaticResource MaterialDesignOutlinedTextBox}"
                  Text="{Binding FilterText,
                                 UpdateSourceTrigger=PropertyChanged}" />
@@ -77,15 +83,21 @@
                   FontSize="14"
                   HorizontalScrollBarVisibility="Disabled"
                   IsReadOnly="True"
-                  ItemsSource="{Binding EnvVariableList}">
-            
+                  ItemsSource="{Binding EnvVariableList}"
+                  SelectionMode="Single"
+                  SelectionUnit="FullRow">
+
             <DataGrid.Columns>
                 <DataGridTextColumn Binding="{Binding Variable}"
                                     Width="Auto"
                                     Header="{DynamicResource EnvironmentInfo_Variable}" />
+
                 <DataGridTextColumn Binding="{Binding Value}"
                                     Width="*"
-                                    Header="{DynamicResource EnvironmentInfo_Value}">
+                                    Header="{DynamicResource EnvironmentInfo_Value}"
+                                    Visibility="{Binding ShowCopyIcon,
+                                                         Source={x:Static config:UserSettings.Setting},
+                                                         Converter={StaticResource BoolToVisInverter}}">
                     <DataGridTextColumn.ElementStyle>
                         <Style TargetType="TextBlock">
                             <Setter Property="TextWrapping" Value="Wrap" />
@@ -93,6 +105,44 @@
                         </Style>
                     </DataGridTextColumn.ElementStyle>
                 </DataGridTextColumn>
+
+                <DataGridTemplateColumn Width="*"
+                                        Header="{DynamicResource EnvironmentInfo_Value}"
+                                        Visibility="{Binding ShowCopyIcon,
+                                                             Source={x:Static config:UserSettings.Setting},
+                                                             Converter={StaticResource BoolToVisConverter}}">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Grid.Column="0"
+                                           Text="{Binding Value}">
+                                    <TextBlock.Style>
+                                        <Style TargetType="TextBlock">
+                                            <Setter Property="TextWrapping" Value="Wrap" />
+                                            <Setter Property="TextTrimming" Value="None" />
+                                        </Style>
+                                    </TextBlock.Style>
+                                </TextBlock>
+
+                                <Button Grid.Column="1"
+                                        Click="CopyButton_Click"
+                                        Command="{Binding DataContext.CopyCellValueCommand,
+                                                          RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        CommandParameter="{Binding Value}"
+                                        Content="&#xE8C8;"
+                                        FontFamily="Segoe Fluent Icons"
+                                        Style="{StaticResource CopyToClipboardButton}"
+                                        Visibility="{Binding IsMouseOver,
+                                                             RelativeSource={RelativeSource AncestorType=DataGridRow},
+                                                             Converter={StaticResource BoolToVisConverter}}" />
+                            </Grid>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
             </DataGrid.Columns>
         </DataGrid>
         <!--#endregion-->
