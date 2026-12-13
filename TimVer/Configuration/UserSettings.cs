@@ -103,6 +103,12 @@ public partial class UserSettings : ConfigManager<UserSettings>
     private bool _showBusType;
 
     /// <summary>
+    /// Show the Copy button in datagrid rows and ...
+    /// </summary>
+    [ObservableProperty]
+    private bool _showCopyIcon;
+
+    /// <summary>
     /// Show the Disk Type column on the Logical Drives page.
     /// </summary>
     [ObservableProperty]

@@ -137,7 +137,7 @@ internal sealed partial class NavigationViewModel : ObservableObject
 
     #region Copy to clipboard command
     [RelayCommand]
-    private async Task CopyToClipboard()
+    private async Task CopyPageToClipboard()
     {
         await ClipboardHelper.CopyPageToClipboard(CurrentViewModel!);
     }
@@ -194,42 +194,44 @@ internal sealed partial class NavigationViewModel : ObservableObject
     }
     #endregion Check for new release
 
-    #region Right mouse button
+    #region Copy DataGrid cell value
     /// <summary>
-    /// Copy (nearly) any text in a TextBlock to the clipboard on right mouse button up.
+    /// Copy a DataGrid cell value to clipboard.
     /// </summary>
     [RelayCommand]
-    private static async Task RightMouseUp(MouseButtonEventArgs e)
+    public static async Task CopyCellValue(object? obj)
     {
-        if (e.OriginalSource is not TextBlock text)
+        if (obj is null)
         {
+            _log.Debug("Copy to clipboard called with no text to copy.");
+            return;
+        }
+        if (string.IsNullOrWhiteSpace(obj.ToString()))
+        {
+            _log.Debug("Copy to clipboard called with no text to copy.");
             return;
         }
 
         try
         {
-            if (await ClipboardHelper.CopyTextToClipboardAsync(text.Text))
+            if (await ClipboardHelper.CopyTextToClipboardAsync(obj.ToString()))
             {
+                _log.Debug($"{obj.ToString()?.Length} characters copied to the clipboard");
                 SnackbarMsg.ClearAndQueueMessage(GetStringResource("MsgText_CopiedToClipboardItem"));
-                _log.Debug($"{text.Text.Length} bytes copied to the clipboard");
             }
             else
             {
-                _log.Error("RightMouseUp clipboard copy failed.");
+                _log.Error("CopyCellValue clipboard copy failed.");
                 SnackbarMsg.ClearAndQueueMessage(GetStringResource("MsgText_CopyToClipboardFail"));
             }
-
-            DataGridRow dgr = MainWindowHelpers.FindParent<DataGridRow>(text);
-            dgr.IsSelected = false;
-            DataGrid dg = MainWindowHelpers.FindParent<DataGrid>(dgr);
-            dg.Items.Refresh();
         }
         catch (Exception ex)
         {
-            _log.Error(ex, $"Right-click event handler failed. {ex.Message}");
+            _log.Error(ex, $"CopyCellValue command failed. {ex.Message}");
+            SnackbarMsg.ClearAndQueueMessage(GetStringResource("MsgText_CopyToClipboardFail"));
         }
     }
-    #endregion Right mouse button
+    #endregion Copy DataGrid cell value
 
     #region Key down events
     /// <summary>
@@ -250,10 +252,15 @@ internal sealed partial class NavigationViewModel : ObservableObject
                 _mainWindow!.NavigationListBox.SelectedValue = FindNavPage(NavPage.About);
                 break;
 
+            case (ModifierKeys.None, Key.F2, _):
+                e.Handled = true;
+                UserSettings.Setting.ShowCopyIcon = !UserSettings.Setting.ShowCopyIcon;
+                break;
+
             // With control
             case (ModifierKeys.Control, Key.C, _):
                 e.Handled = true;
-                await CopyToClipboard();
+                await CopyPageToClipboard();
                 break;
 
             case (ModifierKeys.Control, Key.OemComma, _):
