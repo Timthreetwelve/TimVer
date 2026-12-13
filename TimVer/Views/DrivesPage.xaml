@@ -222,7 +222,7 @@
                                   DragCompleted="DetailsSplitter_DragCompleted"
                                   IsTabStop="False"
                                   ResizeBehavior="PreviousAndNext"
-                                  Style="{DynamicResource MaterialDesignGridSplitter}" />
+                                  Style="{DynamicResource GridSplitterStyle}" />
                     <!--#endregion-->
 
                     <!--#region TextBlocks for details-->
