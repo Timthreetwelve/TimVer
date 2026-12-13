@@ -25,9 +25,6 @@ internal static class ResourceHelpers
     /// </summary>
     /// <param name="key">The key.</param>
     /// <returns>String</returns>
-    /// <remarks>
-    /// Want to throw here so that missing resource doesn't make it into a release.
-    /// </remarks>
     /// <exception cref="ArgumentNullException">Resource description is null.</exception>
     /// <exception cref="ArgumentException">Resource was not found.</exception>
     public static string GetStringResource(string key)
@@ -54,7 +51,10 @@ internal static class ResourceHelpers
         {
             if (Debugger.IsAttached)
             {
-                throw new ArgumentNullException($"Resource not found: {key}");
+                _log.Error($"Resource not found: {key}");
+                string message = $"Resource not found in ResourceHelper:GetStringResource. Key = {key}";
+                MessageBox.Show(message, "Resource not found", MessageBoxButton.OK, MessageBoxImage.Error);
+                return $"Resource not found: {key}";
             }
             else
             {
