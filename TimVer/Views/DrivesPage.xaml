@@ -68,15 +68,17 @@
                           HorizontalAlignment="Stretch"
                           VerticalAlignment="Stretch"
                           d:ItemsSource="{d:SampleData ItemCount=5}"
-                          materialDesign:DataGridAssist.CellPadding="{Binding RowSpacing, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource Spacing}}"
+                          materialDesign:DataGridAssist.CellPadding="{Binding RowSpacing,
+                                                                              Source={x:Static config:UserSettings.Setting},
+                                                                              Converter={StaticResource Spacing}}"
                           materialDesign:ThemeAssist.Theme="Inherit"
                           AutoGenerateColumns="False"
                           Background="{DynamicResource MaterialDesign.Brush.Card.Background}"
                           CanUserSortColumns="True"
                           CellStyle="{StaticResource DisplayOnly}"
-                          FontFamily="{Binding SelectedFont, Source={x:Static config:UserSettings.Setting}}"
-                          FontSize="14"
-                          FrozenColumnCount="1"
+                          FontFamily="{Binding SelectedFont,
+                                               Source={x:Static config:UserSettings.Setting}}"
+                          FontSize="14" FrozenColumnCount="1"
                           HeadersVisibility="Column"
                           IsReadOnly="True"
                           ItemsSource="{Binding LogicalDrivesList}"
@@ -91,20 +93,30 @@
                                             HeaderStyle="{StaticResource AlignHeaderLeft}" />
                         <DataGridTextColumn Binding="{Binding DriveType}"
                                             Header="{DynamicResource DriveInfo_Type}"
-                                            Visibility="{Binding ShowTypeL, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                            Visibility="{Binding ShowTypeL,
+                                                                 Source={x:Static config:UserSettings.Setting},
+                                                                 Converter={StaticResource BooleanToVisibilityConverter}}" />
 
                         <DataGridTextColumn Binding="{Binding Format}"
                                             Header="{DynamicResource DriveInfo_Format}"
                                             HeaderStyle="{StaticResource AlignHeaderLeft}"
-                                            Visibility="{Binding ShowFormat, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                            Visibility="{Binding ShowFormat,
+                                                                 Source={x:Static config:UserSettings.Setting},
+                                                                 Converter={StaticResource BooleanToVisibilityConverter}}" />
 
                         <DataGridTextColumn Binding="{Binding TotalSize, StringFormat=N2, ConverterCulture={x:Static global:CultureInfo.CurrentUICulture}}"
                                             ElementStyle="{StaticResource AlignRight}"
-                                            Header="{Binding Use1024, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BoolToString}, ConverterParameter=Size}"
+                                            Header="{Binding Use1024,
+                                                             Source={x:Static config:UserSettings.Setting},
+                                                             Converter={StaticResource BoolToString},
+                                                             ConverterParameter=Size}"
                                             HeaderStyle="{StaticResource AlignHeaderRight}" />
                         <DataGridTextColumn Binding="{Binding GBFree, StringFormat=N2, ConverterCulture={x:Static global:CultureInfo.CurrentUICulture}}"
                                             ElementStyle="{StaticResource AlignRight}"
-                                            Header="{Binding Use1024, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BoolToString}, ConverterParameter=Free}"
+                                            Header="{Binding Use1024,
+                                                             Source={x:Static config:UserSettings.Setting},
+                                                             Converter={StaticResource BoolToString},
+                                                             ConverterParameter=Free}"
                                             HeaderStyle="{StaticResource AlignHeaderRight}" />
                         <DataGridTextColumn Binding="{Binding PercentFree, StringFormat=P1, ConverterCulture={x:Static global:CultureInfo.CurrentUICulture}}"
                                             ElementStyle="{StaticResource AlignRight}"
@@ -127,11 +139,11 @@
                 <Grid>
                     <!--#region Row definitions-->
                     <Grid.RowDefinitions>
-                        <RowDefinition Height="*"
-                                       MinHeight="100" />
+                        <RowDefinition Height="*" MinHeight="100" />
                         <RowDefinition Height="Auto" />
                         <RowDefinition x:Name="DetailsRow"
-                                       Height="{Binding DetailsHeight, Source={x:Static config:UserSettings.Setting}}" />
+                                       Height="{Binding DetailsHeight,
+                                                        Source={x:Static config:UserSettings.Setting}}" />
 
                     </Grid.RowDefinitions>
                     <!--#endregion-->
@@ -143,14 +155,17 @@
                               HorizontalAlignment="Stretch"
                               VerticalAlignment="Stretch"
                               d:ItemsSource="{d:SampleData ItemCount=3}"
-                              materialDesign:DataGridAssist.CellPadding="{Binding RowSpacing, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource Spacing}}"
+                              materialDesign:DataGridAssist.CellPadding="{Binding RowSpacing,
+                                                                                  Source={x:Static config:UserSettings.Setting},
+                                                                                  Converter={StaticResource Spacing}}"
                               materialDesign:ThemeAssist.Theme="Inherit"
                               AutoGenerateColumns="False"
                               Background="{DynamicResource MaterialDesign.Brush.Card.Background}"
                               CanUserResizeRows="False"
                               CanUserSortColumns="True"
                               CellStyle="{StaticResource DisplayOnly}"
-                              FontFamily="{Binding SelectedFont, Source={x:Static config:UserSettings.Setting}}"
+                              FontFamily="{Binding SelectedFont,
+                                                   Source={x:Static config:UserSettings.Setting}}"
                               FontSize="14"
                               HeadersVisibility="Column"
                               IsReadOnly="True"
@@ -161,53 +176,84 @@
                         <DataGrid.Columns>
                             <DataGridTextColumn Binding="{Binding Message}"
                                                 Header="{DynamicResource DriveInfo_Message}"
-                                                Visibility="{Binding GetPhysicalDrives, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BoolToVisInverter}}" />
+                                                Visibility="{Binding GetPhysicalDrives,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BoolToVisInverter}}" />
                             <DataGridTextColumn Binding="{Binding Index}"
                                                 ElementStyle="{StaticResource AlignCenter}"
                                                 Header="{DynamicResource DriveInfo_DeviceID}" />
                             <DataGridTextColumn Binding="{Binding Size, StringFormat=N2, ConverterCulture={x:Static global:CultureInfo.CurrentUICulture}}"
                                                 ElementStyle="{StaticResource AlignRight}"
-                                                Header="{Binding Use1024, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BoolToString}, ConverterParameter=Size}" />
+                                                Header="{Binding Use1024,
+                                                                 Source={x:Static config:UserSettings.Setting},
+                                                                 Converter={StaticResource BoolToString},
+                                                                 ConverterParameter=Size}" />
                             <DataGridTextColumn Binding="{Binding Partitions}"
                                                 ElementStyle="{StaticResource AlignCenter}"
                                                 Header="{DynamicResource DriveInfo_Partitions}"
-                                                Visibility="{Binding ShowPartitions, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowPartitions,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding DriveLetters}"
                                                 Header="{DynamicResource DriveInfo_DriveLetters}"
-                                                Visibility="{Binding ShowDriveLetters, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowDriveLetters,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding DiskType}"
                                                 Header="{DynamicResource DriveInfo_DiskType}"
-                                                Visibility="{Binding ShowDiskType, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowDiskType,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding MediaType}"
                                                 Header="{DynamicResource DriveInfo_MediaType}"
-                                                Visibility="{Binding ShowMediaType, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowMediaType,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding Interface}"
                                                 Header="{DynamicResource DriveInfo_Interface}"
-                                                Visibility="{Binding ShowInterface, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowInterface,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding BusType}"
                                                 Header="{DynamicResource DriveInfo_BusType}"
-                                                Visibility="{Binding ShowBusType, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowBusType,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding Health}"
                                                 Header="{DynamicResource DriveInfo_Health}"
-                                                Visibility="{Binding ShowHealth, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowHealth,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding PartitionStyle}"
                                                 Header="{DynamicResource DriveInfo_PartitionStyle}"
-                                                Visibility="{Binding ShowPartitionStyle, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowPartitionStyle,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding IsBoot}"
                                                 Header="{DynamicResource DriveInfo_BootDrive}"
-                                                Visibility="{Binding ShowBootDrive, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowBootDrive,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding Model}"
                                                 Header="{DynamicResource DriveInfo_Model}"
-                                                Visibility="{Binding ShowModel, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowModel,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding Name}"
                                                 Header="{DynamicResource DriveInfo_Name}"
-                                                Visibility="{Binding ShowName, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowName,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding FriendlyName}"
                                                 Header="{DynamicResource DriveInfo_FriendlyName}"
-                                                Visibility="{Binding ShowFriendlyName, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowFriendlyName,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                             <DataGridTextColumn Binding="{Binding SerialNumber}"
                                                 Header="{DynamicResource DriveInfo_SerialNumber}"
-                                                Visibility="{Binding ShowSerialNumber, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BooleanToVisibilityConverter}}" />
+                                                Visibility="{Binding ShowSerialNumber,
+                                                                     Source={x:Static config:UserSettings.Setting},
+                                                                     Converter={StaticResource BooleanToVisibilityConverter}}" />
                         </DataGrid.Columns>
                     </DataGrid>
                     <!--#endregion-->
@@ -234,7 +280,8 @@
                             <Grid Margin="5,10"
                                   d:DataContext="{d:DesignInstance models:PhysicalDrives,
                                                                    IsDesignTimeCreatable=False}"
-                                  DataContext="{Binding SelectedItem, ElementName=PDisksDataGrid}">
+                                  DataContext="{Binding SelectedItem,
+                                                        ElementName=PDisksDataGrid}">
                                 <!--#region Row & Column definitions-->
                                 <Grid.ColumnDefinitions>
                                     <ColumnDefinition Width="18" />
@@ -263,243 +310,227 @@
                                 </Grid.RowDefinitions>
                                 <!--#endregion-->
 
-                                <TextBlock Grid.Row="0"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="0" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_DeviceID}" />
-                                <Border Grid.Row="0"
-                                        Grid.Column="3"
+                                <Border Grid.Row="0" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding Index}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding Index}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="1"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="1" Grid.Column="1"
                                            VerticalAlignment="Center">
                                     <Run Text="{DynamicResource DriveInfo_Size}" />
                                     <Run Text="{Binding Use1024, Source={x:Static config:UserSettings.Setting}, Converter={StaticResource BoolToString}, ConverterParameter=Size}" />
                                 </TextBlock>
-                                <Border Grid.Row="1"
-                                        Grid.Column="3"
+                                <Border Grid.Row="1" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding Size}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding Size}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="2"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="2" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_Partitions}" />
-                                <Border Grid.Row="2"
-                                        Grid.Column="3"
+                                <Border Grid.Row="2" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding Partitions}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding Partitions}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="3"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="3" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_DriveLetters}" />
-                                <Border Grid.Row="3"
-                                        Grid.Column="3"
+                                <Border Grid.Row="3" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding DriveLetters}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding DriveLetters}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="4"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="4" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_MediaType}" />
-                                <Border Grid.Row="4"
-                                        Grid.Column="3"
+                                <Border Grid.Row="4" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding MediaType}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding MediaType}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="5"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="5" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_DiskType}" />
-                                <Border Grid.Row="5"
-                                        Grid.Column="3"
+                                <Border Grid.Row="5" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding DiskType}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding DiskType}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="6"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="6" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_Interface}" />
-                                <Border Grid.Row="6"
-                                        Grid.Column="3"
+                                <Border Grid.Row="6" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding Interface}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding Interface}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="7"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="7" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_BusType}" />
-                                <Border Grid.Row="7"
-                                        Grid.Column="3"
+                                <Border Grid.Row="7" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding BusType}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding BusType}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="8"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="8" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_Health}" />
-                                <Border Grid.Row="8"
-                                        Grid.Column="3"
+                                <Border Grid.Row="8" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding Health}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding Health}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="9"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="9" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_PartitionStyle}" />
-                                <Border Grid.Row="9"
-                                        Grid.Column="3"
+                                <Border Grid.Row="9" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding PartitionStyle}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding PartitionStyle}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="10"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="10" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_BootDrive}" />
-                                <Border Grid.Row="10"
-                                        Grid.Column="3"
+                                <Border Grid.Row="10" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding IsBoot}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding IsBoot}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="11"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="11" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_SystemDrive}" />
-                                <Border Grid.Row="11"
-                                        Grid.Column="3"
+                                <Border Grid.Row="11" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding IsSystem}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding IsSystem}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="12"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="12" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_Model}" />
-                                <Border Grid.Row="12"
-                                        Grid.Column="3"
+                                <Border Grid.Row="12" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding Model}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding Model}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="13"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="13" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_Name}" />
-                                <Border Grid.Row="13"
-                                        Grid.Column="3"
+                                <Border Grid.Row="13" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding Name}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding Name}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="14"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="14" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_FriendlyName}" />
-                                <Border Grid.Row="14"
-                                        Grid.Column="3"
+                                <Border Grid.Row="14" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding FriendlyName}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding FriendlyName}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>
                                 </Border>
 
-                                <TextBlock Grid.Row="15"
-                                           Grid.Column="1"
+                                <TextBlock Grid.Row="15" Grid.Column="1"
                                            VerticalAlignment="Center"
                                            Text="{DynamicResource DriveInfo_SerialNumber}" />
-                                <Border Grid.Row="15"
-                                        Grid.Column="3"
+                                <Border Grid.Row="15" Grid.Column="3"
                                         Background="Transparent">
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="{Binding SerialNumber}" />
-                                        <Button Command="{Binding DataContext.CopyCellValueCommand, RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
+                                        <Button Command="{Binding DataContext.CopyCellValueCommand,
+                                                                  RelativeSource={RelativeSource AncestorType={x:Type Window}}}"
                                                 CommandParameter="{Binding SerialNumber}"
                                                 Style="{StaticResource DetailCopyButtonStyle}" />
                                     </StackPanel>

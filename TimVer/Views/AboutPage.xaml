@@ -9,7 +9,8 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:viewmodels="clr-namespace:TimVer.ViewModels"
              mc:Ignorable="d"
-             d:DesignHeight="650" d:DesignWidth="800"
+             d:DesignHeight="650"
+             d:DesignWidth="800"
              FontFamily="Segoe UI" FontSize="14"
              TextElement.Foreground="{DynamicResource MaterialDesign.Brush.Foreground}">
 
@@ -49,9 +50,10 @@
                 <!--#region Icon in upper right-->
                 <Image Grid.Row="0" Grid.RowSpan="2"
                        Grid.Column="2"
+                       Panel.ZIndex="1"
                        Width="50"
                        HorizontalAlignment="Right"
-                       VerticalAlignment="Top" Panel.ZIndex="1">
+                       VerticalAlignment="Top">
                     <Image.Style>
                         <Style TargetType="{x:Type Image}">
                             <Setter Property="Source" Value="\Images\TV.png" />
@@ -78,12 +80,13 @@
                            Text="{DynamicResource About_Version}" />
                 <StackPanel Grid.Row="1" Grid.Column="2"
                             Orientation="Horizontal">
-                    <TextBlock 
-                           Text="{x:Static helpers:BuildInfo.VersionString}"
-                           TextWrapping="Wrap"
-                           ToolTip="{x:Static helpers:AppInfo.AppProductVersion}"
-                           ToolTipService.Placement="Top" />
-                    <TextBlock Text="{Binding Source={x:Static helpers:AppInfo.Architecture}, StringFormat='({0})'}" Margin="10,0,0,0" />
+                    <TextBlock Text="{x:Static helpers:BuildInfo.VersionString}"
+                               TextWrapping="Wrap"
+                               ToolTip="{x:Static helpers:AppInfo.AppProductVersion}"
+                               ToolTipService.Placement="Top" />
+                    <TextBlock Margin="10,0,0,0"
+                               Text="{Binding Source={x:Static helpers:AppInfo.Architecture},
+                                              StringFormat='({0})'}" />
                 </StackPanel>
 
 
@@ -96,7 +99,8 @@
                     <Hyperlink Command="{Binding GoToGitHubCommand}"
                                CommandParameter="https://github.com/Timthreetwelve"
                                Foreground="{DynamicResource MaterialDesign.Brush.Foreground}">
-                        <TextBlock Text="Tim Kennedy" TextWrapping="Wrap" />
+                        <TextBlock Text="Tim Kennedy"
+                                   TextWrapping="Wrap" />
                     </Hyperlink>
                 </TextBlock>
 
@@ -181,7 +185,8 @@
                                    Foreground="{DynamicResource MaterialDesign.Brush.Foreground}"
                                    ToolTip="https://github.com/Timthreetwelve/TimVer/wiki"
                                    ToolTipService.Placement="Top">
-                            <TextBlock Text="TimVer Wiki" TextWrapping="Wrap" />
+                            <TextBlock Text="TimVer Wiki"
+                                       TextWrapping="Wrap" />
                         </Hyperlink>
                     </TextBlock>
                 </StackPanel>

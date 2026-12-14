@@ -8,9 +8,9 @@
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:viewmodels="clr-namespace:TimVer.ViewModels"
              mc:Ignorable="d"
+             d:DataContext="{d:DesignInstance Type=viewmodels:WindowsInfoViewModel}"
              d:DesignHeight="450"
              d:DesignWidth="600"
-             d:DataContext="{d:DesignInstance Type=viewmodels:WindowsInfoViewModel}"
              TextElement.Foreground="{DynamicResource MaterialDesign.Brush.Foreground}">
 
     <!--#region Resources-->
