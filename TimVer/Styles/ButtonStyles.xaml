@@ -102,8 +102,8 @@
 
     <!--#region Detail Copy Button Style-->
     <Style TargetType="Button"
-               x:Key="DetailCopyButtonStyle"
-               BasedOn="{StaticResource MaterialDesignPaperButton}">
+           x:Key="DetailCopyButtonStyle"
+           BasedOn="{StaticResource MaterialDesignPaperButton}">
         <Setter Property="Background" Value="Transparent" />
         <Setter Property="BorderBrush" Value="Transparent" />
         <Setter Property="BorderThickness" Value="1" />
