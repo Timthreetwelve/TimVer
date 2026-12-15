@@ -252,11 +252,6 @@ internal sealed partial class NavigationViewModel : ObservableObject
                 _mainWindow!.NavigationListBox.SelectedValue = FindNavPage(NavPage.About);
                 break;
 
-            case (ModifierKeys.None, Key.F2, _):
-                e.Handled = true;
-                UserSettings.Setting.ShowCopyIcon = !UserSettings.Setting.ShowCopyIcon;
-                break;
-
             // With control
             case (ModifierKeys.Control, Key.C, _):
                 e.Handled = true;
