@@ -85,10 +85,17 @@ public partial class UserSettings : ConfigManager<UserSettings>
     private Spacing _rowSpacing = Spacing.Comfortable;
 
     /// <summary>
-    /// Font used in datagrids.
+    /// Font used in data grids.
     /// </summary>
     [ObservableProperty]
     private string? _selectedFont = "Segoe UI";
+
+
+    /// <summary>
+    /// Whether the shortcut expander is open.
+    /// </summary>
+    [ObservableProperty]
+    private bool _shortcutExpanderOpen = true;
 
     /// <summary>
     /// Show the Boot Drive column on the Logical Drives page.
@@ -103,7 +110,7 @@ public partial class UserSettings : ConfigManager<UserSettings>
     private bool _showBusType;
 
     /// <summary>
-    /// Show the Copy button in datagrid rows and ...
+    /// Show the Copy button in data grid rows and details when applicable.
     /// </summary>
     [ObservableProperty]
     private bool _showCopyIcon;

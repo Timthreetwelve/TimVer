@@ -11,6 +11,11 @@ internal sealed partial class AboutViewModel
         {
             AddNote();
         }
+
+        if (AnnotatedShortcutList.Count == 0)
+        {
+            AddShortcuts();
+        }
         _ = CheckForNewReleaseOnLoadAsync();
     }
     #endregion Constructor
@@ -71,6 +76,10 @@ internal sealed partial class AboutViewModel
     public List<UILanguage> AnnotatedLanguageList { get; } = [];
     #endregion Annotated Language translation list
 
+    #region Annotated keyboard shortcut list
+    public List<ShortcutItem> AnnotatedShortcutList { get; } = [];
+    #endregion Annotated keyboard shortcut list
+
     #region Add note to list of languages
     private void AddNote()
     {
@@ -90,4 +99,18 @@ internal sealed partial class AboutViewModel
         }
     }
     #endregion Add note to list of languages
+
+    #region Add keyboard shortcuts
+    private void AddShortcuts()
+    {
+        try
+        {
+            AnnotatedShortcutList.AddRange(ShortcutHelpers.GetShortcutList());
+        }
+        catch (Exception ex)
+        {
+            _log.Error(ex, "Error in AddShortcuts");
+        }
+    }
+    #endregion Add keyboard shortcuts
 }
