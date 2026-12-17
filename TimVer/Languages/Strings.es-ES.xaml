@@ -13,7 +13,7 @@
 
         Language name:               Español (es-ES)
 
-        Translation contributed by:  Timthreetwelve and Google Translate and HaydenHildreth
+        Translation contributed by:  Timthreetwelve, Google Translate and HaydenHildreth
 
         Date last update:            2026/12/17
 
@@ -300,25 +300,25 @@
     <sys:String x:Key="SettingsItem_PhysicalDriveOptions">Opciones de unidad física</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Altura de la fila</sys:String>
     <sys:String x:Key="SettingsItem_RowHeightToolTip">Esta configuración se aplica a la altura de la fila en las páginas Información de la unidad, Entorno e Historial.</sys:String>
-    <sys:String x:Key="SettingsItem_ShowBootDriveColumn">Mostrar columna unidad de arranque</sys:String>
-    <sys:String x:Key="SettingsItem_ShowBusTypeColumn">Mostrar columna tipo de bus</sys:String>
-    <sys:String x:Key="SettingsItem_ShowDiskTypeColumn">Mostrar columna tipo de disco</sys:String>
+    <sys:String x:Key="SettingsItem_ShowBootDriveColumn">Mostrar columna de unidad de arranque</sys:String>
+    <sys:String x:Key="SettingsItem_ShowBusTypeColumn">Mostrar columna de tipo de bus</sys:String>
+    <sys:String x:Key="SettingsItem_ShowDiskTypeColumn">Mostrar columna de tipo de disco</sys:String>
     <sys:String x:Key="SettingsItem_ShowDriveLettersColumn">Mostrar columna de letra de unidad</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Mostrar Salir en la barra de navegación</sys:String>
     <sys:String x:Key="SettingsItem_ShowFormatColumn">Mostrar columna de formato</sys:String>
-    <sys:String x:Key="SettingsItem_ShowFriendlyName">Mostrar columna nombre descriptivo</sys:String>
+    <sys:String x:Key="SettingsItem_ShowFriendlyName">Mostrar columna de nombre descriptivo</sys:String>
     <sys:String x:Key="SettingsItem_ShowHealthColumn">Mostrar columna de salud</sys:String>
     <sys:String x:Key="SettingsItem_ShowInterfaceColumn">Mostrar columna de interfaz</sys:String>
-    <sys:String x:Key="SettingsItem_ShowMediaTypeColumn">Mostrar columna tipo de medio</sys:String>
-    <sys:String x:Key="SettingsItem_ShowModelColumn">Mostrar columna modelo</sys:String>
+    <sys:String x:Key="SettingsItem_ShowMediaTypeColumn">Mostrar columna de tipo de medio</sys:String>
+    <sys:String x:Key="SettingsItem_ShowModelColumn">Mostrar columna de modelo</sys:String>
     <sys:String x:Key="SettingsItem_ShowNameColumn">Mostrar columna de nombre</sys:String>
     <sys:String x:Key="SettingsItem_ShowNetworkDrives">Incluir unidades de red</sys:String>
-    <sys:String x:Key="SettingsItem_ShowPartitionsColumn">Mostrar columna particiones</sys:String>
-    <sys:String x:Key="SettingsItem_ShowPartitionStyleColumn">Mostrar columna estilo de partición</sys:String>
+    <sys:String x:Key="SettingsItem_ShowPartitionsColumn">Mostrar columna de particiones</sys:String>
+    <sys:String x:Key="SettingsItem_ShowPartitionStyleColumn">Mostrar columna de estilo de partición</sys:String>
     <sys:String x:Key="SettingsItem_ShowReadyDrives">Mostrar solo unidades en estado "Listo"</sys:String>
     <sys:String x:Key="SettingsItem_ShowRemovableDrives">Incluir unidades extraíbles</sys:String>
     <sys:String x:Key="SettingsItem_ShowSerialNumber">Mostrar columna de número de serie</sys:String>
-    <sys:String x:Key="SettingsItem_ShowTypeColumn">Mostrar columna tipo</sys:String>
+    <sys:String x:Key="SettingsItem_ShowTypeColumn">Mostrar columna de tipo</sys:String>
     <sys:String x:Key="SettingsItem_StartCentered">Comience con la ventana centrada en la pantalla</sys:String>
     <sys:String x:Key="SettingsItem_Theme">Tema</sys:String>
     <sys:String x:Key="SettingsItem_UISize">Tamaño de la interfaz de usuario</sys:String>
