@@ -13,16 +13,16 @@
 
         Language name:               Español (es-ES)
 
-        Translation contributed by:  Timthreetwelve and Google Translate
+        Translation contributed by:  Timthreetwelve and Google Translate and HaydenHildreth
 
-        Date last update:            2026/07/24
+        Date last update:            2026/12/17
 
         ======================================================================
 
     -->
 
     <!--  About Page  -->
-    <sys:String x:Key="About_BuildDate">La fecha del commit</sys:String>
+    <sys:String x:Key="About_BuildDate">Fecha del commit</sys:String>
     <sys:String x:Key="About_CommitID">ID de commit</sys:String>
     <sys:String x:Key="About_CommitIDToolTip">ID de commit completo:</sys:String>
     <sys:String x:Key="About_Contribute">Contribuir con una traducción</sys:String>
@@ -42,7 +42,7 @@
     <sys:String x:Key="About_Translations">Traducciones</sys:String>
     <sys:String x:Key="About_Update">Actualizar TimVer</sys:String>
     <sys:String x:Key="About_UpdateFound">Una versión más reciente está disponible</sys:String>
-    <sys:String x:Key="About_UpdateFoundTooltip">Haz clic para ir a la página de versiones de GitHub</sys:String>
+    <sys:String x:Key="About_UpdateFoundTooltip">Haga clic para ir a la página de versiones de GitHub</sys:String>
     <sys:String x:Key="About_UpdateText">Buscar actualizaciones de TimVer</sys:String>
     <sys:String x:Key="About_UpdateToolTip">Consultar GitHub para una versión más reciente</sys:String>
     <sys:String x:Key="About_Version">Versión</sys:String>
@@ -61,8 +61,8 @@
     <sys:String x:Key="Button_No">No</sys:String>
     <sys:String x:Key="Button_OK">OK</sys:String>
     <sys:String x:Key="Button_OpenFolder">Abrir la carpeta de la aplicación</sys:String>
-    <sys:String x:Key="Button_OpenAppFolder">Abra la carpeta de la aplicación</sys:String>
-    <sys:String x:Key="Button_OpenFolderToolTip">Abra la carpeta TimVer en el explorador de archivos</sys:String>
+    <sys:String x:Key="Button_OpenAppFolder">Abrir la carpeta de la aplicación</sys:String>
+    <sys:String x:Key="Button_OpenFolderToolTip">Abrir la carpeta TimVer en el explorador de archivos</sys:String>
     <sys:String x:Key="Button_OpenLogFile">Ver archivo de registro</sys:String>
     <sys:String x:Key="Button_OpenLogFileToolTip">Abrir el archivo de registro en la aplicación por defecto</sys:String>
     <sys:String x:Key="Button_ThreeDotToolTip">Acciones adicionales</sys:String>
@@ -71,10 +71,10 @@
     <sys:String x:Key="Button_ExportSettingsToolTip">Exportar la configuración actual a un archivo.</sys:String>
     <sys:String x:Key="Button_ImportSettings">Importar configuración</sys:String>
     <sys:String x:Key="Button_ImportSettingsToolTip">Importar la configuración de un archivo.</sys:String>
-    <sys:String x:Key="Button_ListSettings">Enumere la configuración</sys:String>
-    <sys:String x:Key="Button_ListSettingsTooltip">Enumere (escriba) la configuración en el archivo de registro.</sys:String>
-    <sys:String x:Key="Button_OpenSettings">Abrir Configuración</sys:String>
-    <sys:String x:Key="Button_OpenSettingsToolTip">Abra el archivo de configuración.</sys:String>
+    <sys:String x:Key="Button_ListSettings">Enumerar la configuración</sys:String>
+    <sys:String x:Key="Button_ListSettingsTooltip">Enumerar (escribir) la configuración en el archivo de registro.</sys:String>
+    <sys:String x:Key="Button_OpenSettings">Abrir configuración</sys:String>
+    <sys:String x:Key="Button_OpenSettingsToolTip">Abrir el archivo de configuración.</sys:String>
     <!--  Disk Drive Information Page  -->
     <sys:String x:Key="DriveInfo_BootDrive">Unidad de arranque</sys:String>
     <sys:String x:Key="DriveInfo_BusType">Tipo de bus</sys:String>
@@ -172,7 +172,7 @@
     <sys:String x:Key="MsgText_ApplicationStarting">está iniciando</sys:String>
     <sys:String x:Key="MsgText_AppUpdateCheckFailed">Error en la búsqueda de actualizaciones.</sys:String>
     <sys:String x:Key="MsgText_AppUpdateChecking">Comprobación de actualización.</sys:String>
-    <sys:String x:Key="MsgText_AppUpdateGoToRelease">¿Quieres ir a la página de lanzamiento?</sys:String>
+    <sys:String x:Key="MsgText_AppUpdateGoToRelease">¿Desea ir a la página de lanzamiento?</sys:String>
     <sys:String x:Key="MsgText_AppUpdateNewerFound">Se ha encontrado una versión más reciente ({0}).</sys:String>
     <sys:String x:Key="MsgText_AppUpdateNoneFound">No se encontraron versiones más recientes.</sys:String>
     <sys:String x:Key="MsgText_CopiedToClipboard">La página actual se copió en el portapapeles.</sys:String>
@@ -267,7 +267,7 @@
     <sys:String x:Key="SettingsEnum_Spacing_Wide">Amplio</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_Dark">Oscuro</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_DarkBlue">Negro azulado</sys:String>
-    <sys:String x:Key="SettingsEnum_Theme_Darker">Más Oscuro</sys:String>
+    <sys:String x:Key="SettingsEnum_Theme_Darker">Más oscuro</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_Light">Claro</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_LightGray">Gris claro</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_System">Sistema</sys:String>
@@ -300,7 +300,7 @@
     <sys:String x:Key="SettingsItem_PhysicalDriveOptions">Opciones de unidad física</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Altura de la fila</sys:String>
     <sys:String x:Key="SettingsItem_RowHeightToolTip">Esta configuración se aplica a la altura de la fila en las páginas Información de la unidad, Entorno e Historial.</sys:String>
-    <sys:String x:Key="SettingsItem_ShowBootDriveColumn">Mostrar columna Unidad de arranque</sys:String>
+    <sys:String x:Key="SettingsItem_ShowBootDriveColumn">Mostrar columna unidad de arranque</sys:String>
     <sys:String x:Key="SettingsItem_ShowBusTypeColumn">Mostrar columna tipo de bus</sys:String>
     <sys:String x:Key="SettingsItem_ShowDiskTypeColumn">Mostrar columna tipo de disco</sys:String>
     <sys:String x:Key="SettingsItem_ShowDriveLettersColumn">Mostrar columna de letra de unidad</sys:String>
