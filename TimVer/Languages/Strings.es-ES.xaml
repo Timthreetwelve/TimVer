@@ -15,7 +15,7 @@
 
         Translation contributed by:  Timthreetwelve, Google Translate and HaydenHildreth
 
-        Date last update:            2026/12/17
+        Date last update:            2026/12/21
 
         ======================================================================
 
@@ -39,6 +39,7 @@
     <sys:String x:Key="About_License">Licencia</sys:String>
     <sys:String x:Key="About_LicenseText">Este proyecto está licenciado bajo los términos de la licencia MIT.</sys:String>
     <sys:String x:Key="About_LicenseToolTip">Ver el documento de licencia</sys:String>
+    <sys:String x:Key="About_Shortcuts">Atajos de teclado</sys:String>
     <sys:String x:Key="About_Translations">Traducciones</sys:String>
     <sys:String x:Key="About_Update">Actualizar TimVer</sys:String>
     <sys:String x:Key="About_UpdateFound">Una versión más reciente está disponible</sys:String>
@@ -329,7 +330,30 @@
     <sys:String x:Key="SettingsItem_UseOSLanguageToolTipLine2">se utilizará si hay una traducción disponible; de ​​lo contrario, se utilizará el inglés (en-US).</sys:String>
     <sys:String x:Key="SettingsItem_EditSettingsWarning">¡Cualquier cambio realizado en el archivo de configuración mientras se ejecuta la aplicación se sobrescribirá!</sys:String>
     <sys:String x:Key="SettingsItem_TranslationToolTipLine1">Representa el número de cadenas en el idioma actual en comparación con el valor predeterminado (en-US).</sys:String>
-    <sys:String x:Key="SettingsItem_TranslationToolTipLine2">Presione Ctrl+Shift+K para comparar archivos de idioma. Los resultados se escriben en el archivo de registro.</sys:String>
+    <sys:String x:Key="SettingsItem_TranslationToolTipLine2">Presione Ctrl+Mayús+K para comparar archivos de idioma. Los resultados se escriben en el archivo de registro.</sys:String>
+    <!-- Keyboard Shortcuts -->
+    <sys:String x:Key="Shortcut_CompareLanguage_Description">Comparar el idioma actual con en-US</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Gesture">Ctrl+Mayús+K</sys:String>
+    <sys:String x:Key="Shortcut_CopyToClipboard_Description">Copiar la página actual al portapapeles</sys:String>
+    <sys:String x:Key="Shortcut_CopyToClipboard_Gesture">Ctrl+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">Recorrer los colores de acento</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Ctrl+Mayús+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Description">Recorrer el espaciado de la altura de las filas</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Gesture">Ctrl+Mayús+R</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Description">Recorrer los temas de la aplicación</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Gesture">Ctrl+Mayús+T</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Description">Disminuir el tamaño de la interfaz de usuario</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Gesture">Ctrl+Menos / Ctrl+tecla menos en el teclado numérico</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Description">Abrir la página Acerca de (esta página)</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Description">Abrir la página de Configuración</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+Coma</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Description">Aumentar el tamaño de la interfaz de usuario</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Gesture">Ctrl+Más / Ctrl+tecla más en el teclado numérico</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Description">Abrir la carpeta de la aplicación</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Gesture">Ctrl+Mayús+F</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Description">Abrir el archivo de configuración</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Gesture">Ctrl+Mayús+S</sys:String>
     <!--  Settings Page Expander Headings  -->
     <sys:String x:Key="SettingsSection_AppSettings">Configuración de la aplicación</sys:String>
     <sys:String x:Key="SettingsSection_DriveSettings">Configuración de la unidad de disco</sys:String>
