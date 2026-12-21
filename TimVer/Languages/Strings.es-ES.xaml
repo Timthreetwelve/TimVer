@@ -13,16 +13,16 @@
 
         Language name:               Español (es-ES)
 
-        Translation contributed by:  Timthreetwelve and Google Translate
+        Translation contributed by:  Timthreetwelve, Google Translate and HaydenHildreth
 
-        Date last update:            2026/07/24
+        Date last update:            2026/12/17
 
         ======================================================================
 
     -->
 
     <!--  About Page  -->
-    <sys:String x:Key="About_BuildDate">La fecha del commit</sys:String>
+    <sys:String x:Key="About_BuildDate">Fecha del commit</sys:String>
     <sys:String x:Key="About_CommitID">ID de commit</sys:String>
     <sys:String x:Key="About_CommitIDToolTip">ID de commit completo:</sys:String>
     <sys:String x:Key="About_Contribute">Contribuir con una traducción</sys:String>
@@ -37,18 +37,18 @@
     <sys:String x:Key="About_GitHub">Sitio web de GitHub</sys:String>
     <sys:String x:Key="About_GitHubToolTip">Visitar la página de TimVer en GitHub</sys:String>
     <sys:String x:Key="About_License">Licencia</sys:String>
-    <sys:String x:Key="About_LicenseText">Este proyecto está de acuerdo con los términos de la licencia MIT.</sys:String>
+    <sys:String x:Key="About_LicenseText">Este proyecto está licenciado bajo los términos de la licencia MIT.</sys:String>
     <sys:String x:Key="About_LicenseToolTip">Ver el documento de licencia</sys:String>
     <sys:String x:Key="About_Translations">Traducciones</sys:String>
     <sys:String x:Key="About_Update">Actualizar TimVer</sys:String>
-    <sys:String x:Key="About_UpdateFound">Una versión más reciente está disponiblee</sys:String>
-    <sys:String x:Key="About_UpdateFoundTooltip">Haz clic para ir a la página de versiones de GitHub</sys:String>
-    <sys:String x:Key="About_UpdateText">Comprobar la versión de TimVer</sys:String>
+    <sys:String x:Key="About_UpdateFound">Una versión más reciente está disponible</sys:String>
+    <sys:String x:Key="About_UpdateFoundTooltip">Haga clic para ir a la página de versiones de GitHub</sys:String>
+    <sys:String x:Key="About_UpdateText">Buscar actualizaciones de TimVer</sys:String>
     <sys:String x:Key="About_UpdateToolTip">Consultar GitHub para una versión más reciente</sys:String>
     <sys:String x:Key="About_Version">Versión</sys:String>
     <!--  Build History Page  -->
-    <sys:String x:Key="BuildHistory_Branch">Sucursal</sys:String>
-    <sys:String x:Key="BuildHistory_Build">Construir</sys:String>
+    <sys:String x:Key="BuildHistory_Branch">Rama</sys:String>
+    <sys:String x:Key="BuildHistory_Build">Compilación</sys:String>
     <sys:String x:Key="BuildHistory_Date">Fecha</sys:String>
     <sys:String x:Key="BuildHistory_Records">registros</sys:String>
     <sys:String x:Key="BuildHistory_Version">Versión</sys:String>
@@ -60,21 +60,21 @@
     <sys:String x:Key="Button_CopyToClipboardToolTip">Copiar esta página en el portapapeles</sys:String>
     <sys:String x:Key="Button_No">No</sys:String>
     <sys:String x:Key="Button_OK">OK</sys:String>
-    <sys:String x:Key="Button_OpenFolder">Abrir la carpeta de aplicaciones</sys:String>
-    <sys:String x:Key="Button_OpenAppFolder">Abra la carpeta de la aplicación</sys:String>
-    <sys:String x:Key="Button_OpenFolderToolTip">Abra la carpeta TimVer en el explorador de archivos</sys:String>
+    <sys:String x:Key="Button_OpenFolder">Abrir la carpeta de la aplicación</sys:String>
+    <sys:String x:Key="Button_OpenAppFolder">Abrir la carpeta de la aplicación</sys:String>
+    <sys:String x:Key="Button_OpenFolderToolTip">Abrir la carpeta TimVer en el explorador de archivos</sys:String>
     <sys:String x:Key="Button_OpenLogFile">Ver archivo de registro</sys:String>
     <sys:String x:Key="Button_OpenLogFileToolTip">Abrir el archivo de registro en la aplicación por defecto</sys:String>
     <sys:String x:Key="Button_ThreeDotToolTip">Acciones adicionales</sys:String>
     <sys:String x:Key="Button_Yes">Sí</sys:String>
-    <sys:String x:Key="Button_ExportSettings">Configuración de exportación</sys:String>
+    <sys:String x:Key="Button_ExportSettings">Exportar configuración</sys:String>
     <sys:String x:Key="Button_ExportSettingsToolTip">Exportar la configuración actual a un archivo.</sys:String>
-    <sys:String x:Key="Button_ImportSettings">Configuración de importación</sys:String>
+    <sys:String x:Key="Button_ImportSettings">Importar configuración</sys:String>
     <sys:String x:Key="Button_ImportSettingsToolTip">Importar la configuración de un archivo.</sys:String>
-    <sys:String x:Key="Button_ListSettings">Enumere la configuración</sys:String>
-    <sys:String x:Key="Button_ListSettingsTooltip">Enumere (escriba) la configuración en el archivo de registro.</sys:String>
-    <sys:String x:Key="Button_OpenSettings">Abrir Configuración</sys:String>
-    <sys:String x:Key="Button_OpenSettingsToolTip">Abra el archivo de configuración.</sys:String>
+    <sys:String x:Key="Button_ListSettings">Enumerar la configuración</sys:String>
+    <sys:String x:Key="Button_ListSettingsTooltip">Enumerar (escribir) la configuración en el archivo de registro.</sys:String>
+    <sys:String x:Key="Button_OpenSettings">Abrir configuración</sys:String>
+    <sys:String x:Key="Button_OpenSettingsToolTip">Abrir el archivo de configuración.</sys:String>
     <!--  Disk Drive Information Page  -->
     <sys:String x:Key="DriveInfo_BootDrive">Unidad de arranque</sys:String>
     <sys:String x:Key="DriveInfo_BusType">Tipo de bus</sys:String>
@@ -98,15 +98,15 @@
     <sys:String x:Key="DriveInfo_DriveType_Removable">Extraíble</sys:String>
     <sys:String x:Key="DriveInfo_DriveType_Unknown">Desconocido</sys:String>
     <sys:String x:Key="DriveInfo_Error">Error en DriveInfo</sys:String>
-    <sys:String x:Key="DriveInfo_ErrorProcessingDrive">Accionamiento de tratamiento de errores</sys:String>
+    <sys:String x:Key="DriveInfo_ErrorProcessingDrive">Error al procesar la unidad</sys:String>
     <sys:String x:Key="DriveInfo_ErrorSeeLog">Error - Ver archivo de registro</sys:String>
     <sys:String x:Key="DriveInfo_Format">Formato</sys:String>
     <sys:String x:Key="DriveInfo_Free">Libre</sys:String>
     <sys:String x:Key="DriveInfo_FreePercent">% Libre</sys:String>
-    <sys:String x:Key="DriveInfo_FriendlyName">Nombre amistoso</sys:String>
+    <sys:String x:Key="DriveInfo_FriendlyName">Nombre descriptivo</sys:String>
     <sys:String x:Key="DriveInfo_Health">Salud</sys:String>
     <sys:String x:Key="DriveInfo_Health_Healthy">Saludable</sys:String>
-    <sys:String x:Key="DriveInfo_Health_Unhealthy">Insalubre</sys:String>
+    <sys:String x:Key="DriveInfo_Health_Unhealthy">No saludable</sys:String>
     <sys:String x:Key="DriveInfo_Health_Unknown">Desconocido</sys:String>
     <sys:String x:Key="DriveInfo_Health_Warning">Advertencia</sys:String>
     <sys:String x:Key="DriveInfo_Index">Índice</sys:String>
@@ -125,11 +125,11 @@
     <sys:String x:Key="DriveInfo_PartitionStyle">Estilo de partición</sys:String>
     <sys:String x:Key="DriveInfo_PhysicalDisabled" xml:space="preserve">La recopilación de información de la unidad física está desactivada.&#x0a;Consulte Configuración > Configuración de la unidad de disco > Habilitar la recopilación de información de la unidad física.</sys:String>
     <sys:String x:Key="DriveInfo_PhysicalDrives">Unidades físicas</sys:String>
-    <sys:String x:Key="DriveInfo_RefreshToolTipLine1">Actualizar la información de la unidad actualizará ambos</sys:String>
+    <sys:String x:Key="DriveInfo_RefreshToolTipLine1">Actualizar la información de la unidad actualizará ambas</sys:String>
     <sys:String x:Key="DriveInfo_RefreshToolTipLine2">Unidades lógicas y físicas (si están habilitadas).</sys:String>
     <sys:String x:Key="DriveInfo_SerialNumber">Número de serie</sys:String>
     <sys:String x:Key="DriveInfo_Size">Tamaño</sys:String>
-    <sys:String x:Key="DriveInfo_SystemDrive">Accionamiento del sistema</sys:String>
+    <sys:String x:Key="DriveInfo_SystemDrive">Unidad del sistema</sys:String>
     <sys:String x:Key="DriveInfo_Type">Tipo</sys:String>
     <sys:String x:Key="DriveInfo_UnauthorizedAccess">Acceso no autorizado</sys:String>
     <sys:String x:Key="DriveInfo_UnknownError">Error desconocido</sys:String>
@@ -158,21 +158,21 @@
     <sys:String x:Key="HardwareInfo_ProcessorCores">Núcleos del procesador</sys:String>
     <sys:String x:Key="HardwareInfo_ProcessorDescription">Descripción del procesador</sys:String>
     <sys:String x:Key="HardwareInfo_SecureBoot">Arranque seguro</sys:String>
-    <sys:String x:Key="HardwareInfo_SecureBoot_Disabled">Discapacitados</sys:String>
+    <sys:String x:Key="HardwareInfo_SecureBoot_Disabled">Desactivado</sys:String>
     <sys:String x:Key="HardwareInfo_SecureBoot_Enabled">Activado</sys:String>
     <sys:String x:Key="HardwareInfo_Threads">Hilos</sys:String>
     <sys:String x:Key="HardwareInfo_UEFI">UEFI</sys:String>
-    <sys:String x:Key="HardwareInfo_Uptime">Uptime</sys:String>
+    <sys:String x:Key="HardwareInfo_Uptime">Tiempo de actividad</sys:String>
     <sys:String x:Key="HardwareInfo_UptimeString">{0} días, {1} horas, {2} minutos, {3} segundos</sys:String>
     <sys:String x:Key="HardwareInfo_Usable">Utilizable</sys:String>
     <!--  Text found in messages (log, message box, status bar, details area, etc.)  -->
     <sys:String x:Key="MsgText_AddedToStartup">TimVer se agregó al inicio de Windows</sys:String>
     <sys:String x:Key="MsgText_AddToStartupFailed" xml:space="preserve">No se pudo agregar TimVer al inicio de Windows.&#x0a;Consulte el archivo de registro para obtener información adicional.</sys:String>
-    <sys:String x:Key="MsgText_ApplicationShutdown">se esta cerrando</sys:String>
-    <sys:String x:Key="MsgText_ApplicationStarting">esta empezando</sys:String>
+    <sys:String x:Key="MsgText_ApplicationShutdown">se está cerrando</sys:String>
+    <sys:String x:Key="MsgText_ApplicationStarting">está iniciando</sys:String>
     <sys:String x:Key="MsgText_AppUpdateCheckFailed">Error en la búsqueda de actualizaciones.</sys:String>
     <sys:String x:Key="MsgText_AppUpdateChecking">Comprobación de actualización.</sys:String>
-    <sys:String x:Key="MsgText_AppUpdateGoToRelease">¿Quieres ir a la página de lanzamiento?</sys:String>
+    <sys:String x:Key="MsgText_AppUpdateGoToRelease">¿Desea ir a la página de lanzamiento?</sys:String>
     <sys:String x:Key="MsgText_AppUpdateNewerFound">Se ha encontrado una versión más reciente ({0}).</sys:String>
     <sys:String x:Key="MsgText_AppUpdateNoneFound">No se encontraron versiones más recientes.</sys:String>
     <sys:String x:Key="MsgText_CopiedToClipboard">La página actual se copió en el portapapeles.</sys:String>
@@ -191,9 +191,9 @@
     <sys:String x:Key="MsgText_HideButNoHistory">Se especificó la opción de línea de comando "ocultar", pero la opción de mantener el historial es falsa.</sys:String>
     <sys:String x:Key="MsgText_Million">Millones</sys:String>
     <sys:String x:Key="MsgText_NotAvailable">No disponible</sys:String>
-    <sys:String x:Key="MsgText_Opening">Apertura</sys:String>
-    <sys:String x:Key="MsgText_OpeningLogFile">Abrir el archivo de registro</sys:String>
-    <sys:String x:Key="MsgText_OpeningReadMeFile">Abrir el archivo Léame</sys:String>
+    <sys:String x:Key="MsgText_Opening">Abriendo</sys:String>
+    <sys:String x:Key="MsgText_OpeningLogFile">Abriendo el archivo de registro</sys:String>
+    <sys:String x:Key="MsgText_OpeningReadMeFile">Abriendo el archivo Léame</sys:String>
     <sys:String x:Key="MsgText_OptionReset">La opción se ha restablecido</sys:String>
     <sys:String x:Key="MsgText_RemovedFromStartup">TimVer fue eliminado del inicio de Windows</sys:String>
     <sys:String x:Key="MsgText_RemoveFromStartupFailed" xml:space="preserve">No se pudo eliminar TimVer del inicio de Windows.&#x0a;Consulte el archivo de registro para obtener información adicional.</sys:String>
@@ -211,7 +211,7 @@
     <sys:String x:Key="MsgText_ErrorSavingSettings">Error al guardar el archivo de configuración.</sys:String>
     <sys:String x:Key="MsgText_ImportSettingsRestart">Reinicie TimVer para usar la configuración importada.</sys:String>
     <!--  Navigation Items and Titles  -->
-    <sys:String x:Key="NavItem_About">Información</sys:String>
+    <sys:String x:Key="NavItem_About">Acerca de</sys:String>
     <sys:String x:Key="NavItem_BuildHistory">Historial de compilación de Windows</sys:String>
     <sys:String x:Key="NavItem_DriveInfo">Especificaciones de la unidad de disco</sys:String>
     <sys:String x:Key="NavItem_Environment">Variables de entorno</sys:String>
@@ -219,7 +219,7 @@
     <sys:String x:Key="NavItem_HardwareInfo">Especificaciones de hardware</sys:String>
     <sys:String x:Key="NavItem_Settings">Configuración</sys:String>
     <sys:String x:Key="NavItem_WindowsInfo">Especificaciones de Windows</sys:String>
-    <sys:String x:Key="NavTitle_About">Información</sys:String>
+    <sys:String x:Key="NavTitle_About">Acerca de</sys:String>
     <sys:String x:Key="NavTitle_BuildHistory">Historial de compilación de Windows</sys:String>
     <sys:String x:Key="NavTitle_DriveInfo">Especificaciones de la unidad de disco</sys:String>
     <sys:String x:Key="NavTitle_Environment">Variables de entorno</sys:String>
@@ -230,10 +230,10 @@
     <sys:String x:Key="SettingsEnum_AccentColor_Amber">Ámbar</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_Black">Negro</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_Blue">Azul</sys:String>
-    <sys:String x:Key="SettingsEnum_AccentColor_BlueGray">Azul Gris</sys:String>
+    <sys:String x:Key="SettingsEnum_AccentColor_BlueGray">Gris azulado</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_Brown">Marrón</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_Cyan">Cian</sys:String>
-    <sys:String x:Key="SettingsEnum_AccentColor_DeepOrange">Naranja oscura</sys:String>
+    <sys:String x:Key="SettingsEnum_AccentColor_DeepOrange">Naranja oscuro</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_DeepPurple">Morado oscuro</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_Gray">Gris</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_Green">Verde</sys:String>
@@ -248,7 +248,7 @@
     <sys:String x:Key="SettingsEnum_AccentColor_Teal">Verde azulado</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_White">Blanco</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_Yellow">Amarillo</sys:String>
-    <sys:String x:Key="SettingsEnum_Navigation_About">Información</sys:String>
+    <sys:String x:Key="SettingsEnum_Navigation_About">Acerca de</sys:String>
     <sys:String x:Key="SettingsEnum_Navigation_DriveInfo">Información de la unidad</sys:String>
     <sys:String x:Key="SettingsEnum_Navigation_Environment">Variables de entorno</sys:String>
     <sys:String x:Key="SettingsEnum_Navigation_HardwareInfo">Información de hardware</sys:String>
@@ -264,15 +264,15 @@
     <sys:String x:Key="SettingsEnum_Size_Smallest">80%</sys:String>
     <sys:String x:Key="SettingsEnum_Spacing_Comfortable">Normal</sys:String>
     <sys:String x:Key="SettingsEnum_Spacing_Compact">Pequeño</sys:String>
-    <sys:String x:Key="SettingsEnum_Spacing_Wide">Grande</sys:String>
+    <sys:String x:Key="SettingsEnum_Spacing_Wide">Amplio</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_Dark">Oscuro</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_DarkBlue">Negro azulado</sys:String>
-    <sys:String x:Key="SettingsEnum_Theme_Darker">Más Oscuro</sys:String>
+    <sys:String x:Key="SettingsEnum_Theme_Darker">Más oscuro</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_Light">Claro</sys:String>
-    <sys:String x:Key="SettingsEnum_Theme_LightGray">Grafito Pálido</sys:String>
+    <sys:String x:Key="SettingsEnum_Theme_LightGray">Gris claro</sys:String>
     <sys:String x:Key="SettingsEnum_Theme_System">Sistema</sys:String>
     <!--  Settings Page Items  -->
-    <sys:String x:Key="SettingsItem_AccentColor">Acentuar el color</sys:String>
+    <sys:String x:Key="SettingsItem_AccentColor">Color de énfasis</sys:String>
     <sys:String x:Key="SettingsItem_AutoUpdateCheck">Comprobar automáticamente si hay una versión más reciente cuando se abra la página Acerca de</sys:String>
     <sys:String x:Key="SettingsItem_BuildHistory">Mantener el historial de compilación</sys:String>
     <sys:String x:Key="SettingsItem_BuildHistoryToolTipLine1">Habilitar esta opción le indicará a TimVer que mantenga un registro de cuándo cambia el número de compilación.</sys:String>
@@ -300,25 +300,25 @@
     <sys:String x:Key="SettingsItem_PhysicalDriveOptions">Opciones de unidad física</sys:String>
     <sys:String x:Key="SettingsItem_RowHeight">Altura de la fila</sys:String>
     <sys:String x:Key="SettingsItem_RowHeightToolTip">Esta configuración se aplica a la altura de la fila en las páginas Información de la unidad, Entorno e Historial.</sys:String>
-    <sys:String x:Key="SettingsItem_ShowBootDriveColumn">Mostrar columna Unidad de arranque</sys:String>
-    <sys:String x:Key="SettingsItem_ShowBusTypeColumn">Mostrar columna Tipo de bus</sys:String>
-    <sys:String x:Key="SettingsItem_ShowDiskTypeColumn">Mostrar columna Tipo de disco</sys:String>
+    <sys:String x:Key="SettingsItem_ShowBootDriveColumn">Mostrar columna de unidad de arranque</sys:String>
+    <sys:String x:Key="SettingsItem_ShowBusTypeColumn">Mostrar columna de tipo de bus</sys:String>
+    <sys:String x:Key="SettingsItem_ShowDiskTypeColumn">Mostrar columna de tipo de disco</sys:String>
     <sys:String x:Key="SettingsItem_ShowDriveLettersColumn">Mostrar columna de letra de unidad</sys:String>
     <sys:String x:Key="SettingsItem_ShowExit">Mostrar Salir en la barra de navegación</sys:String>
     <sys:String x:Key="SettingsItem_ShowFormatColumn">Mostrar columna de formato</sys:String>
-    <sys:String x:Key="SettingsItem_ShowFriendlyName">Mostrar columna Friendly Name</sys:String>
+    <sys:String x:Key="SettingsItem_ShowFriendlyName">Mostrar columna de nombre descriptivo</sys:String>
     <sys:String x:Key="SettingsItem_ShowHealthColumn">Mostrar columna de salud</sys:String>
     <sys:String x:Key="SettingsItem_ShowInterfaceColumn">Mostrar columna de interfaz</sys:String>
-    <sys:String x:Key="SettingsItem_ShowMediaTypeColumn">Mostrar columna Tipo de medio</sys:String>
-    <sys:String x:Key="SettingsItem_ShowModelColumn">Mostrar columna Modelo</sys:String>
+    <sys:String x:Key="SettingsItem_ShowMediaTypeColumn">Mostrar columna de tipo de medio</sys:String>
+    <sys:String x:Key="SettingsItem_ShowModelColumn">Mostrar columna de modelo</sys:String>
     <sys:String x:Key="SettingsItem_ShowNameColumn">Mostrar columna de nombre</sys:String>
     <sys:String x:Key="SettingsItem_ShowNetworkDrives">Incluir unidades de red</sys:String>
-    <sys:String x:Key="SettingsItem_ShowPartitionsColumn">Mostrar columna Particiones</sys:String>
-    <sys:String x:Key="SettingsItem_ShowPartitionStyleColumn">Mostrar columna Estilo de partición</sys:String>
+    <sys:String x:Key="SettingsItem_ShowPartitionsColumn">Mostrar columna de particiones</sys:String>
+    <sys:String x:Key="SettingsItem_ShowPartitionStyleColumn">Mostrar columna de estilo de partición</sys:String>
     <sys:String x:Key="SettingsItem_ShowReadyDrives">Mostrar solo unidades en estado "Listo"</sys:String>
     <sys:String x:Key="SettingsItem_ShowRemovableDrives">Incluir unidades extraíbles</sys:String>
     <sys:String x:Key="SettingsItem_ShowSerialNumber">Mostrar columna de número de serie</sys:String>
-    <sys:String x:Key="SettingsItem_ShowTypeColumn">Mostrar columna Tipo</sys:String>
+    <sys:String x:Key="SettingsItem_ShowTypeColumn">Mostrar columna de tipo</sys:String>
     <sys:String x:Key="SettingsItem_StartCentered">Comience con la ventana centrada en la pantalla</sys:String>
     <sys:String x:Key="SettingsItem_Theme">Tema</sys:String>
     <sys:String x:Key="SettingsItem_UISize">Tamaño de la interfaz de usuario</sys:String>
@@ -335,15 +335,15 @@
     <sys:String x:Key="SettingsSection_DriveSettings">Configuración de la unidad de disco</sys:String>
     <sys:String x:Key="SettingsSection_Language">Idioma</sys:String>
     <sys:String x:Key="SettingsSection_UISettings">Configuración de la interfaz de usuario</sys:String>
-    <sys:String x:Key="SettingsSubHead_AppSettings">Página inicial, Opciones de historial, Mostrar usuario y Registrar detalle</sys:String>
+    <sys:String x:Key="SettingsSubHead_AppSettings">Página inicial, Opciones de historial, Mostrar usuario y Detalle del registro</sys:String>
     <sys:String x:Key="SettingsSubHead_DriveSettings">Utilice GB o GiB, incluya unidades por estado y más</sys:String>
     <sys:String x:Key="SettingsSubHead_Language">Configuración de idioma (trabajo en progreso)</sys:String>
-    <sys:String x:Key="SettingsSubHead_UISettings">Tema, color de acento, tamaño de la interfaz de usuario, altura de fila, posición inicial y más</sys:String>
+    <sys:String x:Key="SettingsSubHead_UISettings">Tema, color de énfasis, tamaño de la interfaz de usuario, altura de fila, posición inicial y más</sys:String>
     <sys:String x:Key="SettingsSection_SettingsFile">Archivo de configuración</sys:String>
     <sys:String x:Key="SettingsSubHead_SettingsFile">Importar, Exportar, Abrir y Enumerar la configuración de la aplicación</sys:String>
     <!--  Windows Information Page  -->
     <sys:String x:Key="WindowsInfo_Architecture">Arquitectura del sistema operativo</sys:String>
-    <sys:String x:Key="WindowsInfo_BuildBranch">Construir sucursal</sys:String>
+    <sys:String x:Key="WindowsInfo_BuildBranch">Rama de compilación</sys:String>
     <sys:String x:Key="WindowsInfo_BuildNumber">Número de compilación de Windows</sys:String>
     <sys:String x:Key="WindowsInfo_DotNetVersion">Versión .NET</sys:String>
     <sys:String x:Key="WindowsInfo_EditionID">ID de edición</sys:String>
