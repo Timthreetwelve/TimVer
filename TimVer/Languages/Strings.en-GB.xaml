@@ -36,5 +36,8 @@
     <!--  Enums for Combo Boxes on the Settings Page  -->
     <sys:String x:Key="SettingsEnum_AccentColor_BlueGray">Blue Grey</sys:String>
     <sys:String x:Key="SettingsEnum_AccentColor_Gray">Grey</sys:String>
+    <!-- Keyboard Shortcuts -->
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">Cycle through the accent colours</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Ctrl+Shift+C</sys:String>
 
 </ResourceDictionary>
