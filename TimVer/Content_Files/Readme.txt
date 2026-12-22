@@ -86,6 +86,11 @@ The Setting page has options that determine how the application looks and runs.
     specific language from the list of defined languages. Changing the language will cause the
     application to restart.
 
+    Translation contributors can enable language testing and put updated resource strings in
+    Strings.test.xaml in the application folder. Restart the application after editing the file.
+    Test strings override the selected language, including shortcut descriptions and gestures on
+    the About page; missing keys continue to use the normal language fallback.
+
     Settings File
     -------------
     This section includes options to Export, Import, Open and List the application's settings.

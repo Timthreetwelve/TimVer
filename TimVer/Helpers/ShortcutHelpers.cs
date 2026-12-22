@@ -39,18 +39,21 @@ internal static class ShortcutHelpers
     {
         ResourceDictionary fallbackDictionary = LoadDictionary(FallbackLanguage);
         ResourceDictionary currentDictionary = GetCurrentOrFallbackDictionary();
+        ResourceDictionary? testDictionary = UserSettings.Setting.LanguageTesting ? App.TestLanguageDictionary : null;
 
         List<ShortcutItem> shortcutList = [];
 
-        foreach (string baseKey in GetShortcutBaseKeys(fallbackDictionary))
+        foreach (string baseKey in GetShortcutBaseKeys(fallbackDictionary, testDictionary))
         {
             string descriptionKey = $"{baseKey}{DescriptionSuffix}";
             string gestureKey = $"{baseKey}{GestureSuffix}";
 
-            string? description = GetStringFromDictionary(currentDictionary, descriptionKey) ??
+            string? description = GetStringFromDictionary(testDictionary, descriptionKey) ??
+                                  GetStringFromDictionary(currentDictionary, descriptionKey) ??
                                   GetStringFromDictionary(fallbackDictionary, descriptionKey);
 
-            string? gesture = GetStringFromDictionary(currentDictionary, gestureKey) ??
+            string? gesture = GetStringFromDictionary(testDictionary, gestureKey) ??
+                              GetStringFromDictionary(currentDictionary, gestureKey) ??
                               GetStringFromDictionary(fallbackDictionary, gestureKey);
 
             if (!string.IsNullOrWhiteSpace(description) && !string.IsNullOrWhiteSpace(gesture))
@@ -99,13 +102,19 @@ internal static class ShortcutHelpers
     /// Gets the curated shortcut base keys followed by any additional keys discovered in the dictionary.
     /// </summary>
     /// <param name="dictionary">Dictionary to scan for uncurated shortcut keys.</param>
+    /// <param name="testDictionary">Optional test dictionary to scan for additional shortcut keys.</param>
     /// <returns>Ordered list of shortcut base keys.</returns>
-    private static List<string> GetShortcutBaseKeys(ResourceDictionary dictionary)
+    private static List<string> GetShortcutBaseKeys(ResourceDictionary dictionary, ResourceDictionary? testDictionary)
     {
         List<string> keys = [.. CuratedShortcutBaseKeys];
+        IEnumerable<string> discoveredKeys = GetDiscoveredShortcutBaseKeys(dictionary);
+        if (testDictionary is not null)
+        {
+            discoveredKeys = discoveredKeys.Concat(GetDiscoveredShortcutBaseKeys(testDictionary));
+        }
 
         // Safety: include any shortcut keys present in resources but not yet curated
-        foreach (string discoveredKey in GetDiscoveredShortcutBaseKeys(dictionary))
+        foreach (string discoveredKey in discoveredKeys)
         {
             bool exists = keys.Any(x => string.Equals(x, discoveredKey, StringComparison.Ordinal));
             if (!exists)
@@ -150,17 +159,12 @@ internal static class ShortcutHelpers
     /// <summary>
     /// Gets a string value from a resource dictionary.
     /// </summary>
-    /// <param name="dictionary">Dictionary to read from.</param>
+    /// <param name="dictionary">Dictionary to read from, if available.</param>
     /// <param name="key">Resource key to look up.</param>
     /// <returns>The string value, or <c>null</c> if the key is not found.</returns>
-    private static string? GetStringFromDictionary(ResourceDictionary dictionary, string key)
+    private static string? GetStringFromDictionary(ResourceDictionary? dictionary, string key)
     {
-        if (!dictionary.Contains(key))
-        {
-            return null;
-        }
-
-        return dictionary[key]?.ToString();
+        return dictionary?.Contains(key) != true ? null : (dictionary[key]?.ToString());
     }
     #endregion Private helper methods
 }
