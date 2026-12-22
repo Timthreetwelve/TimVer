@@ -36,7 +36,7 @@ Self-contained versions are available if .NET 10 isn't installed. See the [relea
 * Shows the current environmental variables. Filter the list by variable name.
 * _Optionally_ keep a history of when new Windows builds were installed.
 * Copy page to the clipboard.
-* Copy indivdual values to the clipboard by right-clicking.
+* Copy indivdual values to the clipboard.
 * Select display language.
 * Select the accent color, font, and any of five themes.
 * Export and import application settings.
