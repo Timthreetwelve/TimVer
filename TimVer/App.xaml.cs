@@ -127,6 +127,7 @@ public partial class App : Application
                     if (testDict.Source != null)
                     {
                         Resources.MergedDictionaries.Add(testDict);
+                        TestLanguageDictionary = testDict;
                         TestLanguageStrings = testDict.Count;
                         TestLanguageFile = testDict.Source.OriginalString;
                         string str = (TestLanguageStrings == 1) ? "string" : "strings";
@@ -243,6 +244,10 @@ public partial class App : Application
     /// Number of language strings in a resource dictionary
     /// </summary>
     public static int LanguageStrings { get; private set; }
+    /// <summary>
+    /// Test resource dictionary loaded at startup, if available.
+    /// </summary>
+    internal static ResourceDictionary? TestLanguageDictionary { get; private set; }
     /// <summary>
     /// Number of language strings in the test resource dictionary
     /// </summary>
