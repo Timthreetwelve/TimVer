@@ -16,7 +16,7 @@
 
         Translation contributed by:  coolvitto
 
-        Date last update:            2026-09-04
+        Date last update:            2026-12-22
 
         ======================================================================
 
@@ -40,6 +40,7 @@
     <sys:String x:Key="About_License">ライセンス</sys:String>
     <sys:String x:Key="About_LicenseText">このプロジェクトは MIT ライセンスの条件に基づいてライセンスされています。</sys:String>
     <sys:String x:Key="About_LicenseToolTip">ライセンス文書を表示</sys:String>
+    <sys:String x:Key="About_Shortcuts">キーボード ショートカット</sys:String>
     <sys:String x:Key="About_Translations">翻訳</sys:String>
     <sys:String x:Key="About_Update">TimVer を更新</sys:String>
     <sys:String x:Key="About_UpdateFound">新しいリリースが利用可能です</sys:String>
@@ -342,6 +343,29 @@
     <sys:String x:Key="SettingsSubHead_Language">言語設定とテスト</sys:String>
     <sys:String x:Key="SettingsSubHead_SettingsFile">アプリケーション設定のインポート、エクスポート、表示、一覧表示</sys:String>
     <sys:String x:Key="SettingsSubHead_UISettings">テーマ、アクセントカラー、UI サイズ、行の高さ、開始位置など</sys:String>
+    <!-- Keyboard Shortcuts -->
+    <sys:String x:Key="Shortcut_CompareLanguage_Description">現在の言語を en-US と比較</sys:String>
+    <sys:String x:Key="Shortcut_CompareLanguage_Gesture">Ctrl+Shift+K</sys:String>
+    <sys:String x:Key="Shortcut_CopyToClipboard_Description">現在のページをクリップボードにコピー</sys:String>
+    <sys:String x:Key="Shortcut_CopyToClipboard_Gesture">Ctrl+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Description">アクセントカラーを順に切り替え</sys:String>
+    <sys:String x:Key="Shortcut_CycleAccentColor_Gesture">Ctrl+Shift+C</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Description">行の高さの間隔を順に切り替え</sys:String>
+    <sys:String x:Key="Shortcut_CycleRowHeight_Gesture">Ctrl+Shift+R</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Description">アプリのテーマを順に切り替え</sys:String>
+    <sys:String x:Key="Shortcut_CycleTheme_Gesture">Ctrl+Shift+T</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Description">UI サイズを縮小</sys:String>
+    <sys:String x:Key="Shortcut_DecreaseUISize_Gesture">Ctrl+Minus / Ctrl+Numpad Minus</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Description">TimVer について (このページ) を開く</sys:String>
+    <sys:String x:Key="Shortcut_GoToAbout_Gesture">F1</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Description">設定ページを開く</sys:String>
+    <sys:String x:Key="Shortcut_GoToSettings_Gesture">Ctrl+Comma</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Description">UI サイズを拡大</sys:String>
+    <sys:String x:Key="Shortcut_IncreaseUISize_Gesture">Ctrl+Plus / Ctrl+Numpad Plus</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Description">アプリのフォルダーを開く</sys:String>
+    <sys:String x:Key="Shortcut_OpenAppFolder_Gesture">Ctrl+Shift+F</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Description">設定ファイルを開く</sys:String>
+    <sys:String x:Key="Shortcut_OpenSettingsFile_Gesture">Ctrl+Shift+S</sys:String>
     <!--  Windows Information Page  -->
     <sys:String x:Key="WindowsInfo_Architecture">アーキテクチャ</sys:String>
     <sys:String x:Key="WindowsInfo_BuildBranch">ビルドブランチ</sys:String>
@@ -529,4 +553,30 @@
     <!-- D | SettingsEnum_Navigation_GraphicsInfo -->
     <!-- D | SettingsItem_ShowVideoSelector -->
     <!-- End of changes on 2026/08/30 @ 19:00 UTC-->
+    
+    <!-- Begin changes on 2026/12/15 @ 01:00 UTC -->
+    <!-- A | About_Shortcuts  -->
+    <!-- A | Shortcut_CompareLanguage_Description  -->
+    <!-- A | Shortcut_CompareLanguage_Gesture  -->
+    <!-- A | Shortcut_CopyToClipboard_Description  -->
+    <!-- A | Shortcut_CopyToClipboard_Gesture  -->
+    <!-- A | Shortcut_CycleAccentColor_Description  -->
+    <!-- A | Shortcut_CycleAccentColor_Gesture  -->
+    <!-- A | Shortcut_CycleRowHeight_Description  -->
+    <!-- A | Shortcut_CycleRowHeight_Gesture  -->
+    <!-- A | Shortcut_CycleTheme_Description  -->
+    <!-- A | Shortcut_CycleTheme_Gesture  -->
+    <!-- A | Shortcut_DecreaseUISize_Description  -->
+    <!-- A | Shortcut_DecreaseUISize_Gesture  -->
+    <!-- A | Shortcut_GoToAbout_Description  -->
+    <!-- A | Shortcut_GoToAbout_Gesture  -->
+    <!-- A | Shortcut_GoToSettings_Description  -->
+    <!-- A | Shortcut_GoToSettings_Gesture  -->
+    <!-- A | Shortcut_IncreaseUISize_Description  -->
+    <!-- A | Shortcut_IncreaseUISize_Gesture  -->
+    <!-- A | Shortcut_OpenAppFolder_Description  -->
+    <!-- A | Shortcut_OpenAppFolder_Gesture  -->
+    <!-- A | Shortcut_OpenSettingsFile_Description"  -->
+    <!-- A | Shortcut_OpenSettingsFile_Gesture  -->
+    <!-- End of changes on 2026/12/15 @ 01:00 UTC -->
 </ResourceDictionary>
